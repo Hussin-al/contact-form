@@ -1,0 +1,7 @@
+dev\contact\ContactApplication.class
+dev\contact\service\ContactService.class
+dev\contact\controller\ContactRestController.class
+dev\contact\dto\ContactForm.class
+dev\contact\model\ContactMessage.class
+dev\contact\repository\ContactRepository.class
+dev\contact\controller\ContactController.class
