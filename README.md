@@ -15,7 +15,7 @@ Kontaktformular mit Spring Boot nach dem MVC-Prinzip. Nachrichten werden in eine
 - Java 17, Spring Boot 3.3
 - Spring Web MVC, Spring Data JPA, Bean Validation
 - Thymeleaf, Bootstrap 5
-- H2 / PostgreSQL
+- H2
 - springdoc-openapi (Swagger UI)
 - Maven
 
